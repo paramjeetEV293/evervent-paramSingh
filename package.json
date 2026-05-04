@@ -1,0 +1,20 @@
+{
+  "name": "enterprise-subscription-management-system-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "backend:dev": "npm run dev --prefix backend",
+    "backend:build": "npm run build --prefix backend",
+    "backend:typecheck": "npm run typecheck --prefix backend",
+    "backend:lint": "npm run lint --prefix backend",
+    "backend:prisma:validate": "npm run prisma:validate --prefix backend",
+    "backend:prisma:generate": "npm run prisma:generate --prefix backend",
+    "backend:prisma:migrate": "cd backend && npm run prisma:migrate --",
+    "backend:db:seed": "npm run db:seed --prefix backend",
+    "frontend:dev": "cd frontend && npm run dev --",
+    "frontend:build": "npm run build --prefix frontend",
+    "frontend:typecheck": "npm run typecheck --prefix frontend",
+    "dev": "npm run backend:dev",
+    "build": "npm run backend:build && npm run frontend:build"
+  }
+}
